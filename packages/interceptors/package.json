@@ -51,7 +51,7 @@
 		"@thi.ng/paths": "^5.2.33"
 	},
 	"devDependencies": {
-		"esbuild": "^0.27.2",
+		"esbuild": "^0.28.0",
 		"typedoc": "^0.28.16",
 		"typescript": "^5.9.3"
 	},
