@@ -44,7 +44,7 @@
 		"@thi.ng/pixel": "^7.5.23"
 	},
 	"devDependencies": {
-		"esbuild": "^0.27.2",
+		"esbuild": "^0.28.1",
 		"typedoc": "^0.28.16",
 		"typescript": "^5.9.3"
 	},
