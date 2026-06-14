@@ -40,7 +40,7 @@
 		"@thi.ng/errors": "^2.5.8"
 	},
 	"devDependencies": {
-		"esbuild": "^0.21.5",
+		"esbuild": "^0.28.1",
 		"typedoc": "^0.25.13",
 		"typescript": "^5.5.2"
 	},
