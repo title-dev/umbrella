@@ -35,7 +35,7 @@
 		"tool:tangle": "../../node_modules/.bin/tangle src/**/*.ts"
 	},
 	"devDependencies": {
-		"esbuild": "^0.21.5",
+		"esbuild": "^0.28.1",
 		"typedoc": "^0.25.13",
 		"typescript": "^5.5.2"
 	},
