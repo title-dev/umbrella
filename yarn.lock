@@ -21,9 +21,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@esbuild/aix-ppc64@npm:0.27.2":
-  version: 0.27.2
-  resolution: "@esbuild/aix-ppc64@npm:0.27.2"
+"@esbuild/aix-ppc64@npm:0.28.1":
+  version: 0.28.1
+  resolution: "@esbuild/aix-ppc64@npm:0.28.1"
   conditions: os=aix & cpu=ppc64
   languageName: node
   linkType: hard
@@ -35,9 +35,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@esbuild/android-arm64@npm:0.27.2":
-  version: 0.27.2
-  resolution: "@esbuild/android-arm64@npm:0.27.2"
+"@esbuild/android-arm64@npm:0.28.1":
+  version: 0.28.1
+  resolution: "@esbuild/android-arm64@npm:0.28.1"
   conditions: os=android & cpu=arm64
   languageName: node
   linkType: hard
@@ -49,9 +49,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@esbuild/android-arm@npm:0.27.2":
-  version: 0.27.2
-  resolution: "@esbuild/android-arm@npm:0.27.2"
+"@esbuild/android-arm@npm:0.28.1":
+  version: 0.28.1
+  resolution: "@esbuild/android-arm@npm:0.28.1"
   conditions: os=android & cpu=arm
   languageName: node
   linkType: hard
@@ -63,9 +63,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@esbuild/android-x64@npm:0.27.2":
-  version: 0.27.2
-  resolution: "@esbuild/android-x64@npm:0.27.2"
+"@esbuild/android-x64@npm:0.28.1":
+  version: 0.28.1
+  resolution: "@esbuild/android-x64@npm:0.28.1"
   conditions: os=android & cpu=x64
   languageName: node
   linkType: hard
@@ -77,9 +77,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@esbuild/darwin-arm64@npm:0.27.2":
-  version: 0.27.2
-  resolution: "@esbuild/darwin-arm64@npm:0.27.2"
+"@esbuild/darwin-arm64@npm:0.28.1":
+  version: 0.28.1
+  resolution: "@esbuild/darwin-arm64@npm:0.28.1"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
@@ -91,9 +91,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@esbuild/darwin-x64@npm:0.27.2":
-  version: 0.27.2
-  resolution: "@esbuild/darwin-x64@npm:0.27.2"
+"@esbuild/darwin-x64@npm:0.28.1":
+  version: 0.28.1
+  resolution: "@esbuild/darwin-x64@npm:0.28.1"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
@@ -105,9 +105,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@esbuild/freebsd-arm64@npm:0.27.2":
-  version: 0.27.2
-  resolution: "@esbuild/freebsd-arm64@npm:0.27.2"
+"@esbuild/freebsd-arm64@npm:0.28.1":
+  version: 0.28.1
+  resolution: "@esbuild/freebsd-arm64@npm:0.28.1"
   conditions: os=freebsd & cpu=arm64
   languageName: node
   linkType: hard
@@ -119,9 +119,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@esbuild/freebsd-x64@npm:0.27.2":
-  version: 0.27.2
-  resolution: "@esbuild/freebsd-x64@npm:0.27.2"
+"@esbuild/freebsd-x64@npm:0.28.1":
+  version: 0.28.1
+  resolution: "@esbuild/freebsd-x64@npm:0.28.1"
   conditions: os=freebsd & cpu=x64
   languageName: node
   linkType: hard
@@ -133,9 +133,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@esbuild/linux-arm64@npm:0.27.2":
-  version: 0.27.2
-  resolution: "@esbuild/linux-arm64@npm:0.27.2"
+"@esbuild/linux-arm64@npm:0.28.1":
+  version: 0.28.1
+  resolution: "@esbuild/linux-arm64@npm:0.28.1"
   conditions: os=linux & cpu=arm64
   languageName: node
   linkType: hard
@@ -147,9 +147,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@esbuild/linux-arm@npm:0.27.2":
-  version: 0.27.2
-  resolution: "@esbuild/linux-arm@npm:0.27.2"
+"@esbuild/linux-arm@npm:0.28.1":
+  version: 0.28.1
+  resolution: "@esbuild/linux-arm@npm:0.28.1"
   conditions: os=linux & cpu=arm
   languageName: node
   linkType: hard
@@ -161,9 +161,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@esbuild/linux-ia32@npm:0.27.2":
-  version: 0.27.2
-  resolution: "@esbuild/linux-ia32@npm:0.27.2"
+"@esbuild/linux-ia32@npm:0.28.1":
+  version: 0.28.1
+  resolution: "@esbuild/linux-ia32@npm:0.28.1"
   conditions: os=linux & cpu=ia32
   languageName: node
   linkType: hard
@@ -175,9 +175,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@esbuild/linux-loong64@npm:0.27.2":
-  version: 0.27.2
-  resolution: "@esbuild/linux-loong64@npm:0.27.2"
+"@esbuild/linux-loong64@npm:0.28.1":
+  version: 0.28.1
+  resolution: "@esbuild/linux-loong64@npm:0.28.1"
   conditions: os=linux & cpu=loong64
   languageName: node
   linkType: hard
@@ -189,9 +189,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@esbuild/linux-mips64el@npm:0.27.2":
-  version: 0.27.2
-  resolution: "@esbuild/linux-mips64el@npm:0.27.2"
+"@esbuild/linux-mips64el@npm:0.28.1":
+  version: 0.28.1
+  resolution: "@esbuild/linux-mips64el@npm:0.28.1"
   conditions: os=linux & cpu=mips64el
   languageName: node
   linkType: hard
@@ -203,9 +203,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@esbuild/linux-ppc64@npm:0.27.2":
-  version: 0.27.2
-  resolution: "@esbuild/linux-ppc64@npm:0.27.2"
+"@esbuild/linux-ppc64@npm:0.28.1":
+  version: 0.28.1
+  resolution: "@esbuild/linux-ppc64@npm:0.28.1"
   conditions: os=linux & cpu=ppc64
   languageName: node
   linkType: hard
@@ -217,9 +217,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@esbuild/linux-riscv64@npm:0.27.2":
-  version: 0.27.2
-  resolution: "@esbuild/linux-riscv64@npm:0.27.2"
+"@esbuild/linux-riscv64@npm:0.28.1":
+  version: 0.28.1
+  resolution: "@esbuild/linux-riscv64@npm:0.28.1"
   conditions: os=linux & cpu=riscv64
   languageName: node
   linkType: hard
@@ -231,9 +231,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@esbuild/linux-s390x@npm:0.27.2":
-  version: 0.27.2
-  resolution: "@esbuild/linux-s390x@npm:0.27.2"
+"@esbuild/linux-s390x@npm:0.28.1":
+  version: 0.28.1
+  resolution: "@esbuild/linux-s390x@npm:0.28.1"
   conditions: os=linux & cpu=s390x
   languageName: node
   linkType: hard
@@ -245,9 +245,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@esbuild/linux-x64@npm:0.27.2":
-  version: 0.27.2
-  resolution: "@esbuild/linux-x64@npm:0.27.2"
+"@esbuild/linux-x64@npm:0.28.1":
+  version: 0.28.1
+  resolution: "@esbuild/linux-x64@npm:0.28.1"
   conditions: os=linux & cpu=x64
   languageName: node
   linkType: hard
@@ -259,9 +259,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@esbuild/netbsd-arm64@npm:0.27.2":
-  version: 0.27.2
-  resolution: "@esbuild/netbsd-arm64@npm:0.27.2"
+"@esbuild/netbsd-arm64@npm:0.28.1":
+  version: 0.28.1
+  resolution: "@esbuild/netbsd-arm64@npm:0.28.1"
   conditions: os=netbsd & cpu=arm64
   languageName: node
   linkType: hard
@@ -273,9 +273,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@esbuild/netbsd-x64@npm:0.27.2":
-  version: 0.27.2
-  resolution: "@esbuild/netbsd-x64@npm:0.27.2"
+"@esbuild/netbsd-x64@npm:0.28.1":
+  version: 0.28.1
+  resolution: "@esbuild/netbsd-x64@npm:0.28.1"
   conditions: os=netbsd & cpu=x64
   languageName: node
   linkType: hard
@@ -287,9 +287,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@esbuild/openbsd-arm64@npm:0.27.2":
-  version: 0.27.2
-  resolution: "@esbuild/openbsd-arm64@npm:0.27.2"
+"@esbuild/openbsd-arm64@npm:0.28.1":
+  version: 0.28.1
+  resolution: "@esbuild/openbsd-arm64@npm:0.28.1"
   conditions: os=openbsd & cpu=arm64
   languageName: node
   linkType: hard
@@ -301,9 +301,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@esbuild/openbsd-x64@npm:0.27.2":
-  version: 0.27.2
-  resolution: "@esbuild/openbsd-x64@npm:0.27.2"
+"@esbuild/openbsd-x64@npm:0.28.1":
+  version: 0.28.1
+  resolution: "@esbuild/openbsd-x64@npm:0.28.1"
   conditions: os=openbsd & cpu=x64
   languageName: node
   linkType: hard
@@ -315,9 +315,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@esbuild/openharmony-arm64@npm:0.27.2":
-  version: 0.27.2
-  resolution: "@esbuild/openharmony-arm64@npm:0.27.2"
+"@esbuild/openharmony-arm64@npm:0.28.1":
+  version: 0.28.1
+  resolution: "@esbuild/openharmony-arm64@npm:0.28.1"
   conditions: os=openharmony & cpu=arm64
   languageName: node
   linkType: hard
@@ -329,9 +329,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@esbuild/sunos-x64@npm:0.27.2":
-  version: 0.27.2
-  resolution: "@esbuild/sunos-x64@npm:0.27.2"
+"@esbuild/sunos-x64@npm:0.28.1":
+  version: 0.28.1
+  resolution: "@esbuild/sunos-x64@npm:0.28.1"
   conditions: os=sunos & cpu=x64
   languageName: node
   linkType: hard
@@ -343,9 +343,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@esbuild/win32-arm64@npm:0.27.2":
-  version: 0.27.2
-  resolution: "@esbuild/win32-arm64@npm:0.27.2"
+"@esbuild/win32-arm64@npm:0.28.1":
+  version: 0.28.1
+  resolution: "@esbuild/win32-arm64@npm:0.28.1"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
@@ -357,9 +357,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@esbuild/win32-ia32@npm:0.27.2":
-  version: 0.27.2
-  resolution: "@esbuild/win32-ia32@npm:0.27.2"
+"@esbuild/win32-ia32@npm:0.28.1":
+  version: 0.28.1
+  resolution: "@esbuild/win32-ia32@npm:0.28.1"
   conditions: os=win32 & cpu=ia32
   languageName: node
   linkType: hard
@@ -371,9 +371,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@esbuild/win32-x64@npm:0.27.2":
-  version: 0.27.2
-  resolution: "@esbuild/win32-x64@npm:0.27.2"
+"@esbuild/win32-x64@npm:0.28.1":
+  version: 0.28.1
+  resolution: "@esbuild/win32-x64@npm:0.28.1"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -391,7 +391,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/transducers-hdom": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -411,7 +411,7 @@ __metadata:
     "@thi.ng/transducers-stats": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -423,7 +423,7 @@ __metadata:
     "@thi.ng/hdom": "workspace:^"
     "@thi.ng/interceptors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -440,7 +440,7 @@ __metadata:
     "@thi.ng/strings": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -456,7 +456,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/transducers-binary": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -474,7 +474,7 @@ __metadata:
     "@thi.ng/rdom-forms": "workspace:^"
     "@thi.ng/rstream": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -495,7 +495,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -512,7 +512,7 @@ __metadata:
     "@thi.ng/random": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -532,7 +532,7 @@ __metadata:
     "@thi.ng/transducers-hdom": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -551,7 +551,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -564,7 +564,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/transducers-binary": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -581,7 +581,7 @@ __metadata:
     "@thi.ng/rstream": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -602,7 +602,7 @@ __metadata:
     "@thi.ng/rstream-dot": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -638,7 +638,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/transducers-hdom": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -657,7 +657,7 @@ __metadata:
     "@thi.ng/transducers-hdom": "workspace:^"
     "@thi.ng/transducers-stats": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -675,7 +675,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/transducers-async": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -687,7 +687,7 @@ __metadata:
     "@thi.ng/atom": "workspace:^"
     "@thi.ng/hdom": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -712,7 +712,7 @@ __metadata:
     "@thi.ng/strings": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -728,7 +728,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -750,7 +750,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/transducers-hdom": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -770,7 +770,7 @@ __metadata:
     "@thi.ng/rdom": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -784,7 +784,7 @@ __metadata:
     "@thi.ng/rdom": "workspace:^"
     "@thi.ng/rstream": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -799,7 +799,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -817,7 +817,7 @@ __metadata:
     "@thi.ng/poisson": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -829,7 +829,7 @@ __metadata:
     "@thi.ng/geom": "workspace:^"
     "@thi.ng/hiccup-canvas": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -847,7 +847,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -860,7 +860,7 @@ __metadata:
     "@thi.ng/hiccup-canvas": "workspace:^"
     "@thi.ng/meta-css": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -874,7 +874,7 @@ __metadata:
     "@thi.ng/hiccup-canvas": "workspace:^"
     "@thi.ng/rstream": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -887,7 +887,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -908,7 +908,7 @@ __metadata:
     "@thi.ng/transducers-hdom": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -925,7 +925,7 @@ __metadata:
     "@thi.ng/transducers-hdom": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -940,7 +940,7 @@ __metadata:
     "@thi.ng/matrices": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -953,7 +953,7 @@ __metadata:
     "@thi.ng/meta-css": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -972,7 +972,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -989,7 +989,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1005,7 +1005,7 @@ __metadata:
     "@thi.ng/meta-css": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1025,7 +1025,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1045,7 +1045,7 @@ __metadata:
     "@thi.ng/vectors": "workspace:^"
     "@thi.ng/webgl": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1060,7 +1060,7 @@ __metadata:
     "@thi.ng/meta-css": "workspace:^"
     "@thi.ng/webgl": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1076,7 +1076,7 @@ __metadata:
     "@thi.ng/transducers-hdom": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1093,7 +1093,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/webgl": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1106,7 +1106,7 @@ __metadata:
     "@thi.ng/grid-iterators": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1124,7 +1124,7 @@ __metadata:
   dependencies:
     "@thi.ng/hdom": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1139,7 +1139,7 @@ __metadata:
     "@thi.ng/strings": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1154,7 +1154,7 @@ __metadata:
     "@thi.ng/rstream": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1169,7 +1169,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1185,7 +1185,7 @@ __metadata:
     "@thi.ng/transducers-hdom": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1202,7 +1202,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1224,7 +1224,7 @@ __metadata:
     "@thi.ng/transducers-hdom": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1241,7 +1241,7 @@ __metadata:
     "@thi.ng/paths": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1256,7 +1256,7 @@ __metadata:
     "@thi.ng/interceptors": "workspace:^"
     "@thi.ng/paths": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1267,7 +1267,7 @@ __metadata:
     "@thi.ng/atom": "workspace:^"
     "@thi.ng/hdom": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1281,7 +1281,7 @@ __metadata:
     "@thi.ng/paths": "workspace:^"
     "@thi.ng/strings": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1291,7 +1291,7 @@ __metadata:
   dependencies:
     "@thi.ng/hdom": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1305,7 +1305,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/transducers-hdom": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1316,7 +1316,7 @@ __metadata:
     "@thi.ng/hdom": "workspace:^"
     "@thi.ng/paths": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1326,7 +1326,7 @@ __metadata:
   dependencies:
     "@thi.ng/hdom": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1336,7 +1336,7 @@ __metadata:
   dependencies:
     "@thi.ng/hdom": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1348,7 +1348,7 @@ __metadata:
     "@thi.ng/hdom": "workspace:^"
     "@thi.ng/paths": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1359,7 +1359,7 @@ __metadata:
     "@thi.ng/hdom": "workspace:^"
     "@thi.ng/hdom-components": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1371,7 +1371,7 @@ __metadata:
     "@thi.ng/hdom": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1390,7 +1390,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1407,7 +1407,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1421,7 +1421,7 @@ __metadata:
     "@thi.ng/rdom": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1435,7 +1435,7 @@ __metadata:
     "@thi.ng/hdom-components": "workspace:^"
     "@thi.ng/hiccup": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1451,7 +1451,7 @@ __metadata:
     "@thi.ng/pixel": "workspace:^"
     "@thi.ng/random": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1465,7 +1465,7 @@ __metadata:
     "@thi.ng/rstream": "workspace:^"
     "@thi.ng/rstream-gestures": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1491,7 +1491,7 @@ __metadata:
     "@thi.ng/transducers-stats": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1504,7 +1504,7 @@ __metadata:
     "@thi.ng/hdom": "workspace:^"
     "@thi.ng/interceptors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1517,7 +1517,7 @@ __metadata:
     "@thi.ng/interceptors": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1534,7 +1534,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1545,7 +1545,7 @@ __metadata:
     "@thi.ng/hdom": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1561,7 +1561,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1576,7 +1576,7 @@ __metadata:
     "@thi.ng/rdom": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1592,7 +1592,7 @@ __metadata:
     "@thi.ng/strings": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1606,7 +1606,7 @@ __metadata:
     "@thi.ng/hdom": "workspace:^"
     "@thi.ng/strings": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1625,7 +1625,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/transducers-hdom": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1640,7 +1640,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/transducers-hdom": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1660,7 +1660,7 @@ __metadata:
     "@thi.ng/strings": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1673,7 +1673,7 @@ __metadata:
     "@thi.ng/rdom": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1688,7 +1688,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/transducers-hdom": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1707,7 +1707,7 @@ __metadata:
     "@thi.ng/transducers-stats": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1745,7 +1745,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/transducers-binary": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1757,7 +1757,7 @@ __metadata:
     "@thi.ng/pixel": "workspace:^"
     "@thi.ng/porter-duff": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1774,7 +1774,7 @@ __metadata:
     "@thi.ng/rstream": "workspace:^"
     "@thi.ng/strings": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1786,7 +1786,7 @@ __metadata:
     "@thi.ng/pixel": "workspace:^"
     "@thi.ng/pixel-dither": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1805,7 +1805,7 @@ __metadata:
     "@thi.ng/rdom": "workspace:^"
     "@thi.ng/rstream": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1819,7 +1819,7 @@ __metadata:
     "@thi.ng/pixel-dither": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1831,7 +1831,7 @@ __metadata:
     "@thi.ng/pixel": "workspace:^"
     "@thi.ng/pixel-convolve": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1851,7 +1851,7 @@ __metadata:
     "@thi.ng/rstream": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1867,7 +1867,7 @@ __metadata:
     "@thi.ng/rstream": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1890,7 +1890,7 @@ __metadata:
     "@thi.ng/strings": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1916,7 +1916,7 @@ __metadata:
     "@thi.ng/poisson": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1930,7 +1930,7 @@ __metadata:
     "@thi.ng/pixel": "workspace:^"
     "@thi.ng/poisson": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1944,7 +1944,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/transducers-hdom": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1965,7 +1965,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1977,7 +1977,7 @@ __metadata:
     "@thi.ng/pixel": "workspace:^"
     "@thi.ng/porter-duff": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -1996,7 +1996,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/transducers-binary": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2012,7 +2012,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2027,7 +2027,7 @@ __metadata:
     "@thi.ng/rdom": "workspace:^"
     "@thi.ng/rstream": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2044,7 +2044,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2059,7 +2059,7 @@ __metadata:
     "@thi.ng/rasterize": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2072,7 +2072,7 @@ __metadata:
     "@thi.ng/rdom": "workspace:^"
     "@thi.ng/transducers-async": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2090,7 +2090,7 @@ __metadata:
     "@thi.ng/rstream": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2106,7 +2106,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2122,7 +2122,7 @@ __metadata:
     "@thi.ng/rstream": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2137,7 +2137,7 @@ __metadata:
     "@thi.ng/rdom": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2154,7 +2154,7 @@ __metadata:
     "@thi.ng/rdom-forms": "workspace:^"
     "@thi.ng/rstream": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2172,7 +2172,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/transducers-fsm": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2187,7 +2187,7 @@ __metadata:
     "@thi.ng/rdom": "workspace:^"
     "@thi.ng/rstream": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2199,7 +2199,7 @@ __metadata:
     "@thi.ng/rdom": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2215,7 +2215,7 @@ __metadata:
     "@thi.ng/rstream": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2231,7 +2231,7 @@ __metadata:
     "@thi.ng/rstream": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2249,7 +2249,7 @@ __metadata:
     "@thi.ng/router": "workspace:^"
     "@thi.ng/rstream": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2268,7 +2268,7 @@ __metadata:
     "@thi.ng/rstream": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2284,7 +2284,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2298,7 +2298,7 @@ __metadata:
     "@thi.ng/rdom": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2320,7 +2320,7 @@ __metadata:
     "@thi.ng/strings": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2340,7 +2340,7 @@ __metadata:
     "@thi.ng/strings": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2360,7 +2360,7 @@ __metadata:
     "@thi.ng/transducers-hdom": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2375,7 +2375,7 @@ __metadata:
     "@thi.ng/interceptors": "workspace:^"
     "@thi.ng/router": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2393,7 +2393,7 @@ __metadata:
     "@thi.ng/rstream-graph": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2407,7 +2407,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/transducers-hdom": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2429,7 +2429,7 @@ __metadata:
     "@thi.ng/rstream-graph": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2441,7 +2441,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/transducers-hdom": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2466,7 +2466,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/transducers-hdom": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2478,7 +2478,7 @@ __metadata:
     "@thi.ng/rstream": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2499,7 +2499,7 @@ __metadata:
     "@thi.ng/system": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2517,7 +2517,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2534,7 +2534,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2551,7 +2551,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2564,7 +2564,7 @@ __metadata:
     "@thi.ng/shader-ast-js": "workspace:^"
     "@thi.ng/shader-ast-stdlib": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2579,7 +2579,7 @@ __metadata:
     "@thi.ng/webgl": "workspace:^"
     "@thi.ng/webgl-shadertoy": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2596,7 +2596,7 @@ __metadata:
     "@thi.ng/webgl": "workspace:^"
     "@thi.ng/webgl-shadertoy": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2610,7 +2610,7 @@ __metadata:
     "@thi.ng/shader-ast-stdlib": "workspace:^"
     "@thi.ng/webgl": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2624,7 +2624,7 @@ __metadata:
     "@thi.ng/shader-ast-stdlib": "workspace:^"
     "@thi.ng/webgl": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2638,7 +2638,7 @@ __metadata:
     "@thi.ng/shader-ast-stdlib": "workspace:^"
     "@thi.ng/webgl": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2653,7 +2653,7 @@ __metadata:
     "@thi.ng/shader-ast-js": "workspace:^"
     "@thi.ng/webgl": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2673,7 +2673,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/transducers-stats": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2694,7 +2694,7 @@ __metadata:
     "@thi.ng/vectors": "workspace:^"
     "@thi.ng/webgl": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2714,7 +2714,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2732,7 +2732,7 @@ __metadata:
     "@thi.ng/vectors": "workspace:^"
     "@thi.ng/webgl": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2747,7 +2747,7 @@ __metadata:
     "@thi.ng/strings": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2763,7 +2763,7 @@ __metadata:
     "@thi.ng/rstream": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2775,7 +2775,7 @@ __metadata:
     "@thi.ng/poisson": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2787,7 +2787,7 @@ __metadata:
     "@thi.ng/math": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2800,7 +2800,7 @@ __metadata:
     "@thi.ng/strings": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2817,7 +2817,7 @@ __metadata:
     "@thi.ng/sax": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2834,7 +2834,7 @@ __metadata:
     "@thi.ng/interceptors": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2849,7 +2849,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/transducers-hdom": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2861,7 +2861,7 @@ __metadata:
     "@thi.ng/text-canvas": "workspace:^"
     "@thi.ng/text-format": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2877,7 +2877,7 @@ __metadata:
     "@thi.ng/text-format": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2896,7 +2896,7 @@ __metadata:
     "@thi.ng/rstream": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2910,7 +2910,7 @@ __metadata:
     "@thi.ng/rdom": "workspace:^"
     "@thi.ng/rstream": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2923,7 +2923,7 @@ __metadata:
     "@thi.ng/hdom": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2962,7 +2962,7 @@ __metadata:
     "@thi.ng/units": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2974,7 +2974,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/transducers-hdom": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -2994,7 +2994,7 @@ __metadata:
     "@thi.ng/rstream-query": "workspace:^"
     "@thi.ng/transducers": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -3013,7 +3013,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/tsne": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -3028,7 +3028,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/vectors": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -3052,7 +3052,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/viz": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -3073,7 +3073,7 @@ __metadata:
     "@thi.ng/vectors": "workspace:^"
     "@thi.ng/viz": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -3091,7 +3091,7 @@ __metadata:
     "@thi.ng/vectors": "workspace:^"
     "@thi.ng/webgl": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -3111,7 +3111,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/webgl": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -3127,7 +3127,7 @@ __metadata:
     "@thi.ng/vectors": "workspace:^"
     "@thi.ng/webgl": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -3145,7 +3145,7 @@ __metadata:
     "@thi.ng/shader-ast": "workspace:^"
     "@thi.ng/webgl": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -3160,7 +3160,7 @@ __metadata:
     "@thi.ng/vectors": "workspace:^"
     "@thi.ng/webgl": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -3174,7 +3174,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/webgl": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -3191,7 +3191,7 @@ __metadata:
     "@thi.ng/vectors": "workspace:^"
     "@thi.ng/webgl": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -3213,7 +3213,7 @@ __metadata:
     "@thi.ng/webgl": "workspace:^"
     "@thi.ng/webgl-msdf": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -3227,7 +3227,7 @@ __metadata:
     "@thi.ng/shader-ast-stdlib": "workspace:^"
     "@thi.ng/webgl": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -3240,7 +3240,7 @@ __metadata:
     "@thi.ng/webgl": "workspace:^"
     "@thi.ng/webgl-shadertoy": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -3261,7 +3261,7 @@ __metadata:
     "@thi.ng/vectors": "workspace:^"
     "@thi.ng/webgl": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -3277,7 +3277,7 @@ __metadata:
     "@thi.ng/shader-ast-stdlib": "workspace:^"
     "@thi.ng/webgl": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -3292,7 +3292,7 @@ __metadata:
     "@thi.ng/transducers-binary": "workspace:^"
     "@thi.ng/transducers-hdom": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -3310,7 +3310,7 @@ __metadata:
     "@thi.ng/transducers": "workspace:^"
     "@thi.ng/transducers-hdom": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -3325,7 +3325,7 @@ __metadata:
     "@thi.ng/wasm-api": "workspace:^"
     "@thi.ng/wasm-api-dom": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -3337,7 +3337,7 @@ __metadata:
     "@thi.ng/wasm-api": "workspace:^"
     "@thi.ng/wasm-api-canvas": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -3350,7 +3350,7 @@ __metadata:
     "@thi.ng/wasm-api-dom": "workspace:^"
     "@thi.ng/wasm-api-schedule": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -3365,7 +3365,7 @@ __metadata:
     "@thi.ng/wasm-api-dom": "workspace:^"
     "@thi.ng/wasm-api-schedule": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -3380,7 +3380,7 @@ __metadata:
     "@thi.ng/wasm-api-schedule": "workspace:^"
     "@thi.ng/wasm-api-webgl": "workspace:^"
     typescript: "npm:^5.9.3"
-    vite: "npm:^7.3.1"
+    vite: "npm:^7.3.2"
   languageName: unknown
   linkType: soft
 
@@ -4063,7 +4063,7 @@ __metadata:
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/sparse": "npm:^1.1.29"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4073,7 +4073,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@thi.ng/api@workspace:packages/api"
   dependencies:
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4086,7 +4086,7 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/matrices": "npm:^3.0.35"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4103,7 +4103,7 @@ __metadata:
     "@thi.ng/strings": "npm:^3.9.35"
     "@thi.ng/text-format": "npm:^2.2.54"
     "@types/node": "npm:^24.10.9"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4119,7 +4119,7 @@ __metadata:
     "@thi.ng/equiv": "npm:^2.1.104"
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/random": "npm:^4.1.39"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4137,7 +4137,7 @@ __metadata:
     "@thi.ng/equiv": "npm:^2.1.104"
     "@thi.ng/object-utils": "npm:^1.3.6"
     "@thi.ng/transducers": "npm:^9.6.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4151,7 +4151,7 @@ __metadata:
     "@thi.ng/equiv": "npm:^2.1.104"
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/paths": "npm:^5.2.33"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4171,7 +4171,7 @@ __metadata:
     "@thi.ng/transducers": "npm:^9.6.23"
     "@thi.ng/units": "npm:^1.1.4"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     serialport: "npm:^13.0.0"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
@@ -4182,7 +4182,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@thi.ng/base-n@workspace:packages/base-n"
   dependencies:
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4195,7 +4195,7 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/timestamp": "npm:^1.1.33"
     "@types/node": "npm:^24.10.9"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     tools: "workspace:^"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
@@ -4213,7 +4213,7 @@ __metadata:
     "@thi.ng/strings": "npm:^3.9.35"
     "@thi.ng/transducers": "npm:^9.6.23"
     "@thi.ng/transducers-binary": "npm:^2.1.195"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4225,7 +4225,7 @@ __metadata:
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/checks": "npm:^3.8.4"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4236,7 +4236,7 @@ __metadata:
   resolution: "@thi.ng/binary@workspace:packages/binary"
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4250,7 +4250,7 @@ __metadata:
     "@thi.ng/binary": "npm:^3.6.3"
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/strings": "npm:^3.9.35"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4261,7 +4261,7 @@ __metadata:
   resolution: "@thi.ng/bitstream@workspace:packages/bitstream"
   dependencies:
     "@thi.ng/errors": "npm:^2.6.3"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4284,7 +4284,7 @@ __metadata:
     "@thi.ng/random": "npm:^4.1.39"
     "@thi.ng/strings": "npm:^3.9.35"
     "@types/node": "npm:^24.10.9"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   bin:
@@ -4301,7 +4301,7 @@ __metadata:
     "@thi.ng/canvas": "npm:^1.1.7"
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/math": "npm:^5.15.3"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     tools: "workspace:^"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
@@ -4320,7 +4320,7 @@ __metadata:
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/timestep": "npm:^1.0.52"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4332,7 +4332,7 @@ __metadata:
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/errors": "npm:^2.6.3"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4344,7 +4344,7 @@ __metadata:
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/dcons": "npm:^3.2.182"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4354,7 +4354,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@thi.ng/canvas@workspace:packages/canvas"
   dependencies:
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     tools: "workspace:^"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
@@ -4371,7 +4371,7 @@ __metadata:
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/random": "npm:^4.1.39"
     "@thi.ng/transducers": "npm:^9.6.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4382,7 +4382,7 @@ __metadata:
   resolution: "@thi.ng/checks@workspace:packages/checks"
   dependencies:
     "@types/node": "npm:^24.10.9"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4398,7 +4398,7 @@ __metadata:
     "@thi.ng/color": "npm:^5.8.10"
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/hex": "npm:^2.4.7"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4421,7 +4421,7 @@ __metadata:
     "@thi.ng/strings": "npm:^3.9.35"
     "@thi.ng/transducers": "npm:^9.6.23"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4439,7 +4439,7 @@ __metadata:
     "@thi.ng/text-canvas": "npm:^3.0.106"
     "@thi.ng/transducers": "npm:^9.6.23"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4454,7 +4454,7 @@ __metadata:
     "@thi.ng/checks": "npm:^3.8.4"
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/rle-pack": "npm:^3.2.0"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4465,7 +4465,7 @@ __metadata:
   resolution: "@thi.ng/compare@workspace:packages/compare"
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4479,7 +4479,7 @@ __metadata:
     "@thi.ng/checks": "npm:^3.8.4"
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4491,7 +4491,7 @@ __metadata:
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/errors": "npm:^2.6.3"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4506,7 +4506,7 @@ __metadata:
     "@thi.ng/buffers": "npm:^1.0.33"
     "@thi.ng/checks": "npm:^3.8.4"
     "@thi.ng/errors": "npm:^2.6.3"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4521,7 +4521,7 @@ __metadata:
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/strings": "npm:^3.9.35"
     "@thi.ng/transducers": "npm:^9.6.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4534,7 +4534,7 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/checks": "npm:^3.8.4"
     "@thi.ng/strings": "npm:^3.9.35"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4551,7 +4551,7 @@ __metadata:
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/random": "npm:^4.1.39"
     "@thi.ng/transducers": "npm:^9.6.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4564,7 +4564,7 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/logger": "npm:^3.2.13"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4577,7 +4577,7 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/dgraph": "npm:^2.1.192"
     "@thi.ng/dot": "npm:^2.1.127"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4592,7 +4592,7 @@ __metadata:
     "@thi.ng/equiv": "npm:^2.1.104"
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/transducers": "npm:^9.6.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4613,7 +4613,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@thi.ng/disjoint-set@workspace:packages/disjoint-set"
   dependencies:
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4625,7 +4625,7 @@ __metadata:
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/pixel": "npm:^7.5.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4641,7 +4641,7 @@ __metadata:
     "@thi.ng/heaps": "npm:^2.1.120"
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4653,7 +4653,7 @@ __metadata:
   dependencies:
     "@thi.ng/checks": "npm:^3.8.4"
     "@thi.ng/mime": "npm:^2.8.6"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4664,7 +4664,7 @@ __metadata:
   resolution: "@thi.ng/dlogic@workspace:packages/dlogic"
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4676,7 +4676,7 @@ __metadata:
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/checks": "npm:^3.8.4"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4691,7 +4691,7 @@ __metadata:
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/transducers": "npm:^9.6.23"
     "@thi.ng/transducers-binary": "npm:^2.1.195"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4707,7 +4707,7 @@ __metadata:
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/random": "npm:^4.1.39"
     "@thi.ng/transducers": "npm:^9.6.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4718,7 +4718,7 @@ __metadata:
   resolution: "@thi.ng/dual-algebra@workspace:packages/dual-algebra"
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4730,7 +4730,7 @@ __metadata:
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/errors": "npm:^2.6.3"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4751,7 +4751,7 @@ __metadata:
     "@thi.ng/logger": "npm:^3.2.13"
     "@thi.ng/malloc": "npm:^6.1.136"
     "@thi.ng/transducers": "npm:^9.6.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4772,7 +4772,7 @@ __metadata:
     "@thi.ng/transducers-binary": "npm:^2.1.195"
     "@thi.ng/trie": "npm:^2.0.13"
     "@types/node": "npm:^24.10.9"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4782,7 +4782,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@thi.ng/emoji@workspace:packages/emoji"
   dependencies:
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4792,7 +4792,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@thi.ng/equiv@workspace:packages/equiv"
   dependencies:
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4803,7 +4803,7 @@ __metadata:
   resolution: "@thi.ng/errors@workspace:packages/errors"
   dependencies:
     "@types/node": "npm:^24.10.9"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4814,7 +4814,7 @@ __metadata:
   resolution: "@thi.ng/expose@workspace:packages/expose"
   dependencies:
     "@types/node": "npm:^24.10.9"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4833,7 +4833,7 @@ __metadata:
     "@thi.ng/logger": "npm:^3.2.13"
     "@thi.ng/random": "npm:^4.1.39"
     "@thi.ng/timestamp": "npm:^1.1.33"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4849,7 +4849,7 @@ __metadata:
     "@thi.ng/logger": "npm:^3.2.13"
     "@thi.ng/random": "npm:^4.1.39"
     "@types/node": "npm:^24.10.9"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4866,7 +4866,7 @@ __metadata:
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/strings": "npm:^3.9.35"
     "@thi.ng/text-canvas": "npm:^3.0.106"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4878,7 +4878,7 @@ __metadata:
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/math": "npm:^5.15.3"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4899,7 +4899,7 @@ __metadata:
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/transducers": "npm:^9.6.23"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4913,7 +4913,7 @@ __metadata:
     "@thi.ng/geom-resample": "npm:^3.0.76"
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4934,7 +4934,7 @@ __metadata:
     "@thi.ng/geom-isec": "npm:^4.0.76"
     "@thi.ng/transducers": "npm:^9.6.23"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4947,7 +4947,7 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/geom-isec": "npm:^4.0.76"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4961,7 +4961,7 @@ __metadata:
     "@thi.ng/geom-poly-utils": "npm:^3.1.13"
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4974,7 +4974,7 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -4993,7 +4993,7 @@ __metadata:
     "@thi.ng/object-utils": "npm:^1.3.6"
     "@thi.ng/transducers": "npm:^9.6.23"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5005,7 +5005,7 @@ __metadata:
   dependencies:
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5018,7 +5018,7 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5032,7 +5032,7 @@ __metadata:
     "@thi.ng/geom-closest-point": "npm:^2.1.204"
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5045,7 +5045,7 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/transducers": "npm:^9.6.23"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5059,7 +5059,7 @@ __metadata:
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5075,7 +5075,7 @@ __metadata:
     "@thi.ng/geom-isec": "npm:^4.0.76"
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5096,7 +5096,7 @@ __metadata:
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/transducers": "npm:^9.6.23"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5112,7 +5112,7 @@ __metadata:
     "@thi.ng/geom-resample": "npm:^3.0.76"
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5124,7 +5124,7 @@ __metadata:
   dependencies:
     "@thi.ng/transducers": "npm:^9.6.23"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5143,7 +5143,7 @@ __metadata:
     "@thi.ng/morton": "npm:^3.1.137"
     "@thi.ng/transducers": "npm:^9.6.23"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5159,7 +5159,7 @@ __metadata:
     "@thi.ng/matrices": "npm:^3.0.35"
     "@thi.ng/pixel": "npm:^7.5.23"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5179,7 +5179,7 @@ __metadata:
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/quad-edge": "npm:^3.1.112"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5199,7 +5199,7 @@ __metadata:
     "@thi.ng/vector-pools": "npm:^3.2.85"
     "@thi.ng/vectors": "npm:^8.6.20"
     "@thi.ng/webgl": "npm:^6.9.95"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5236,7 +5236,7 @@ __metadata:
     "@thi.ng/strings": "npm:^3.9.35"
     "@thi.ng/transducers": "npm:^9.6.23"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5252,7 +5252,7 @@ __metadata:
     "@thi.ng/random": "npm:^4.1.39"
     "@thi.ng/transducers": "npm:^9.6.23"
     "@thi.ng/zipper": "npm:^2.1.162"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5270,7 +5270,7 @@ __metadata:
     "@thi.ng/morton": "npm:^3.1.137"
     "@thi.ng/random": "npm:^4.1.39"
     "@thi.ng/transducers": "npm:^9.6.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5286,7 +5286,7 @@ __metadata:
     "@thi.ng/hiccup-css": "npm:^2.7.78"
     "@thi.ng/strings": "npm:^3.9.35"
     "@types/node": "npm:^24.10.9"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   bin:
@@ -5305,7 +5305,7 @@ __metadata:
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/hdom": "npm:^9.4.101"
     "@thi.ng/hiccup-canvas": "npm:^3.2.8"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5321,7 +5321,7 @@ __metadata:
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/transducers": "npm:^9.6.23"
     "@thi.ng/transducers-stats": "npm:^2.2.53"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5334,7 +5334,7 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/checks": "npm:^3.8.4"
     "@thi.ng/hdom": "npm:^9.4.101"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5353,7 +5353,7 @@ __metadata:
     "@thi.ng/hiccup": "npm:^5.3.37"
     "@thi.ng/logger": "npm:^3.2.13"
     "@thi.ng/prefixes": "npm:^2.3.65"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5366,7 +5366,7 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/compare": "npm:^2.4.40"
     "@thi.ng/equiv": "npm:^2.1.104"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5376,7 +5376,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@thi.ng/hex@workspace:packages/hex"
   dependencies:
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5394,7 +5394,7 @@ __metadata:
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/pixel": "npm:^7.5.23"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5405,7 +5405,7 @@ __metadata:
   resolution: "@thi.ng/hiccup-carbon-icons@workspace:packages/hiccup-carbon-icons"
   dependencies:
     "@thi.ng/hiccup": "npm:^5.3.37"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5419,7 +5419,7 @@ __metadata:
     "@thi.ng/checks": "npm:^3.8.4"
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/transducers": "npm:^9.6.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5433,7 +5433,7 @@ __metadata:
     "@thi.ng/defmulti": "npm:^3.0.90"
     "@thi.ng/parse": "npm:^2.6.43"
     "@thi.ng/strings": "npm:^3.9.35"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5444,7 +5444,7 @@ __metadata:
   resolution: "@thi.ng/hiccup-html@workspace:packages/hiccup-html"
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5465,7 +5465,7 @@ __metadata:
     "@thi.ng/parse": "npm:^2.6.43"
     "@thi.ng/strings": "npm:^3.9.35"
     "@thi.ng/text-canvas": "npm:^3.0.106"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5479,7 +5479,7 @@ __metadata:
     "@thi.ng/checks": "npm:^3.8.4"
     "@thi.ng/color": "npm:^5.8.10"
     "@thi.ng/prefixes": "npm:^2.3.65"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5494,7 +5494,7 @@ __metadata:
     "@thi.ng/checks": "npm:^3.8.4"
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/strings": "npm:^3.9.35"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5506,7 +5506,7 @@ __metadata:
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/errors": "npm:^2.6.3"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5522,7 +5522,7 @@ __metadata:
     "@thi.ng/strings": "npm:^3.9.35"
     "@thi.ng/transducers": "npm:^9.6.23"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5546,7 +5546,7 @@ __metadata:
     "@thi.ng/prefixes": "npm:^2.3.65"
     "@thi.ng/vectors": "npm:^8.6.20"
     "@types/node": "npm:^24.10.9"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     sharp: "npm:^0.34.5"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
@@ -5566,7 +5566,7 @@ __metadata:
     "@thi.ng/ramp": "npm:^3.3.72"
     "@thi.ng/transducers": "npm:^9.6.23"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5582,7 +5582,7 @@ __metadata:
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/logger": "npm:^3.2.13"
     "@thi.ng/paths": "npm:^5.2.33"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5596,7 +5596,7 @@ __metadata:
     "@thi.ng/checks": "npm:^3.8.4"
     "@thi.ng/dlogic": "npm:^2.1.115"
     "@thi.ng/errors": "npm:^2.6.3"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5611,7 +5611,7 @@ __metadata:
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/random": "npm:^4.1.39"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5625,7 +5625,7 @@ __metadata:
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/random": "npm:^4.1.39"
     "@thi.ng/strings": "npm:^3.9.35"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   bin:
@@ -5640,7 +5640,7 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/arrays": "npm:^2.14.7"
     "@thi.ng/checks": "npm:^3.8.4"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5651,7 +5651,7 @@ __metadata:
   resolution: "@thi.ng/leaky-bucket@workspace:packages/leaky-bucket"
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5663,7 +5663,7 @@ __metadata:
   dependencies:
     "@thi.ng/checks": "npm:^3.8.4"
     "@thi.ng/errors": "npm:^2.6.3"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5682,7 +5682,7 @@ __metadata:
     "@thi.ng/object-utils": "npm:^1.3.6"
     "@thi.ng/sexpr": "npm:^1.1.21"
     "@thi.ng/strings": "npm:^3.9.35"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5692,7 +5692,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@thi.ng/logger@workspace:packages/logger"
   dependencies:
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5703,7 +5703,7 @@ __metadata:
   resolution: "@thi.ng/lowdisc@workspace:packages/lowdisc"
   dependencies:
     "@thi.ng/errors": "npm:^2.6.3"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5721,7 +5721,7 @@ __metadata:
     "@thi.ng/random": "npm:^4.1.39"
     "@thi.ng/transducers": "npm:^9.6.23"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5735,7 +5735,7 @@ __metadata:
     "@thi.ng/binary": "npm:^3.6.3"
     "@thi.ng/checks": "npm:^3.8.4"
     "@thi.ng/errors": "npm:^2.6.3"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5751,7 +5751,7 @@ __metadata:
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/strings": "npm:^3.9.35"
     "@thi.ng/transducers": "npm:^9.6.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5762,7 +5762,7 @@ __metadata:
   resolution: "@thi.ng/math@workspace:packages/math"
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5776,7 +5776,7 @@ __metadata:
     "@thi.ng/checks": "npm:^3.8.4"
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5787,7 +5787,7 @@ __metadata:
   resolution: "@thi.ng/memoize@workspace:packages/memoize"
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5812,7 +5812,7 @@ __metadata:
     "@thi.ng/text-format": "npm:^2.2.54"
     "@thi.ng/transducers": "npm:^9.6.23"
     "@types/node": "npm:^24.10.9"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   bin:
@@ -5827,7 +5827,7 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5838,7 +5838,7 @@ __metadata:
   resolution: "@thi.ng/mime@workspace:packages/mime"
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5852,7 +5852,7 @@ __metadata:
     "@thi.ng/binary": "npm:^3.6.3"
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/math": "npm:^5.15.3"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5865,7 +5865,7 @@ __metadata:
     "@thi.ng/checks": "npm:^3.8.4"
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/strings": "npm:^3.9.35"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5877,7 +5877,7 @@ __metadata:
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/checks": "npm:^3.8.4"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5892,7 +5892,7 @@ __metadata:
     "@thi.ng/compare": "npm:^2.4.40"
     "@thi.ng/defmulti": "npm:^3.0.90"
     "@thi.ng/equiv": "npm:^2.1.104"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5907,7 +5907,7 @@ __metadata:
     "@thi.ng/defmulti": "npm:^3.0.90"
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/strings": "npm:^3.9.35"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5920,7 +5920,7 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/checks": "npm:^3.8.4"
     "@thi.ng/errors": "npm:^2.6.3"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5941,7 +5941,7 @@ __metadata:
     "@thi.ng/pixel-dominant-colors": "npm:^2.0.29"
     "@thi.ng/transducers": "npm:^9.6.23"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5956,7 +5956,7 @@ __metadata:
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/pixel": "npm:^7.5.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5969,7 +5969,7 @@ __metadata:
     "@thi.ng/checks": "npm:^3.8.4"
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/pixel": "npm:^7.5.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5983,7 +5983,7 @@ __metadata:
     "@thi.ng/k-means": "npm:^2.0.28"
     "@thi.ng/pixel": "npm:^7.5.23"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -5995,7 +5995,7 @@ __metadata:
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/pixel": "npm:^7.5.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6008,7 +6008,7 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/pixel": "npm:^7.5.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     geotiff: "npm:2.1.4-beta.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
@@ -6022,7 +6022,7 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/pixel": "npm:^7.5.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6034,7 +6034,7 @@ __metadata:
   dependencies:
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/pixel": "npm:^7.5.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6048,7 +6048,7 @@ __metadata:
     "@thi.ng/binary": "npm:^3.6.3"
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/pixel": "npm:^7.5.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6064,7 +6064,7 @@ __metadata:
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/porter-duff": "npm:^2.1.126"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6082,7 +6082,7 @@ __metadata:
     "@thi.ng/logger": "npm:^3.2.13"
     "@thi.ng/pointfree": "npm:^3.1.134"
     "@types/node": "npm:^24.10.9"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     pegjs: "npm:0.11.0-master.f69239d"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
@@ -6100,7 +6100,7 @@ __metadata:
     "@thi.ng/compose": "npm:^3.0.51"
     "@thi.ng/equiv": "npm:^2.1.104"
     "@thi.ng/errors": "npm:^2.6.3"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6115,7 +6115,7 @@ __metadata:
     "@thi.ng/geom-accel": "npm:^4.1.76"
     "@thi.ng/random": "npm:^4.1.39"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6126,7 +6126,7 @@ __metadata:
   resolution: "@thi.ng/porter-duff@workspace:packages/porter-duff"
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6136,7 +6136,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@thi.ng/prefixes@workspace:packages/prefixes"
   dependencies:
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6155,7 +6155,7 @@ __metadata:
     "@thi.ng/parse": "npm:^2.6.43"
     "@thi.ng/random": "npm:^4.1.39"
     "@thi.ng/strings": "npm:^3.9.35"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6166,7 +6166,7 @@ __metadata:
   resolution: "@thi.ng/quad-edge@workspace:packages/quad-edge"
   dependencies:
     "@thi.ng/errors": "npm:^2.6.3"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6183,7 +6183,7 @@ __metadata:
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/transducers": "npm:^9.6.23"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6196,7 +6196,7 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/base-n": "npm:^2.7.60"
     "@thi.ng/random": "npm:^4.1.39"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6208,7 +6208,7 @@ __metadata:
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/errors": "npm:^2.6.3"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6220,7 +6220,7 @@ __metadata:
   dependencies:
     "@thi.ng/bitstream": "npm:^2.4.41"
     "@thi.ng/transducers": "npm:^9.6.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6237,7 +6237,7 @@ __metadata:
     "@thi.ng/porter-duff": "npm:^2.1.126"
     "@thi.ng/random": "npm:^4.1.39"
     "@thi.ng/transducers": "npm:^9.6.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6254,7 +6254,7 @@ __metadata:
     "@thi.ng/object-utils": "npm:^1.3.6"
     "@thi.ng/rdom": "npm:^1.7.74"
     "@thi.ng/rstream": "npm:^9.3.13"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6271,7 +6271,7 @@ __metadata:
     "@thi.ng/rstream": "npm:^9.3.13"
     "@thi.ng/strings": "npm:^3.9.35"
     "@thi.ng/transducers": "npm:^9.6.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6287,7 +6287,7 @@ __metadata:
     "@thi.ng/hiccup-html": "npm:^2.7.46"
     "@thi.ng/rdom": "npm:^1.7.74"
     "@thi.ng/rstream": "npm:^9.3.13"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6305,7 +6305,7 @@ __metadata:
     "@thi.ng/prefixes": "npm:^2.3.65"
     "@thi.ng/rstream": "npm:^9.3.13"
     "@thi.ng/strings": "npm:^3.9.35"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6319,7 +6319,7 @@ __metadata:
     "@thi.ng/checks": "npm:^3.8.4"
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/paths": "npm:^5.2.33"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6332,7 +6332,7 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/bitstream": "npm:^2.4.41"
     "@thi.ng/errors": "npm:^2.6.3"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6346,7 +6346,7 @@ __metadata:
     "@thi.ng/checks": "npm:^3.8.4"
     "@thi.ng/equiv": "npm:^2.1.104"
     "@thi.ng/errors": "npm:^2.6.3"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6358,7 +6358,7 @@ __metadata:
   dependencies:
     "@thi.ng/csp": "npm:^3.3.13"
     "@thi.ng/rstream": "npm:^9.3.13"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6371,7 +6371,7 @@ __metadata:
     "@thi.ng/rstream": "npm:^9.3.13"
     "@thi.ng/strings": "npm:^3.9.35"
     "@thi.ng/transducers": "npm:^9.6.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6386,7 +6386,7 @@ __metadata:
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/rstream": "npm:^9.3.13"
     "@thi.ng/transducers": "npm:^9.6.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6404,7 +6404,7 @@ __metadata:
     "@thi.ng/resolve-map": "npm:^7.1.126"
     "@thi.ng/rstream": "npm:^9.3.13"
     "@thi.ng/transducers": "npm:^9.6.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6416,7 +6416,7 @@ __metadata:
   dependencies:
     "@thi.ng/rstream": "npm:^9.3.13"
     "@types/node": "npm:^24.10.9"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6432,7 +6432,7 @@ __metadata:
     "@thi.ng/rstream": "npm:^9.3.13"
     "@thi.ng/strings": "npm:^3.9.35"
     "@thi.ng/transducers": "npm:^9.6.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6452,7 +6452,7 @@ __metadata:
     "@thi.ng/rstream": "npm:^9.3.13"
     "@thi.ng/rstream-dot": "npm:^3.0.162"
     "@thi.ng/transducers": "npm:^9.6.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6471,7 +6471,7 @@ __metadata:
     "@thi.ng/logger": "npm:^3.2.13"
     "@thi.ng/transducers": "npm:^9.6.23"
     "@types/node": "npm:^24.10.9"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6485,7 +6485,7 @@ __metadata:
     "@thi.ng/strings": "npm:^3.9.35"
     "@thi.ng/transducers": "npm:^9.6.23"
     "@thi.ng/transducers-fsm": "npm:^2.2.156"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6500,7 +6500,7 @@ __metadata:
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/matrices": "npm:^3.0.35"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6512,7 +6512,7 @@ __metadata:
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/checks": "npm:^3.8.4"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6537,7 +6537,7 @@ __metadata:
     "@thi.ng/timestamp": "npm:^1.1.33"
     "@thi.ng/uuid": "npm:^1.1.46"
     "@types/node": "npm:^24.10.9"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6551,7 +6551,7 @@ __metadata:
     "@thi.ng/checks": "npm:^3.8.4"
     "@thi.ng/defmulti": "npm:^3.0.90"
     "@thi.ng/strings": "npm:^3.9.35"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6565,7 +6565,7 @@ __metadata:
     "@thi.ng/checks": "npm:^3.8.4"
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/shader-ast": "npm:^1.1.37"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6583,7 +6583,7 @@ __metadata:
     "@thi.ng/pixel": "npm:^7.5.23"
     "@thi.ng/shader-ast": "npm:^1.1.37"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6599,7 +6599,7 @@ __metadata:
     "@thi.ng/logger": "npm:^3.2.13"
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/shader-ast": "npm:^1.1.37"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6611,7 +6611,7 @@ __metadata:
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/shader-ast": "npm:^1.1.37"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6627,7 +6627,7 @@ __metadata:
     "@thi.ng/dgraph": "npm:^2.1.192"
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/logger": "npm:^3.2.13"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6639,7 +6639,7 @@ __metadata:
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
     assemblyscript: "npm:0.28.9"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6655,7 +6655,7 @@ __metadata:
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/transducers-binary": "npm:^2.1.195"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6671,7 +6671,7 @@ __metadata:
     "@thi.ng/compare": "npm:^2.4.40"
     "@thi.ng/random": "npm:^4.1.39"
     "@thi.ng/transducers": "npm:^9.6.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6685,7 +6685,7 @@ __metadata:
     "@thi.ng/associative": "npm:^7.1.26"
     "@thi.ng/checks": "npm:^3.8.4"
     "@thi.ng/errors": "npm:^2.6.3"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6698,7 +6698,7 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/transducers": "npm:^9.6.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6712,7 +6712,7 @@ __metadata:
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/hex": "npm:^2.4.7"
     "@thi.ng/memoize": "npm:^4.0.38"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6725,7 +6725,7 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/dgraph": "npm:^2.1.192"
     "@thi.ng/logger": "npm:^3.2.13"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6746,7 +6746,7 @@ __metadata:
     "@thi.ng/strings": "npm:^3.9.35"
     "@thi.ng/transducers": "npm:^9.6.23"
     "@types/node": "npm:^24.10.9"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   bin:
@@ -6767,7 +6767,7 @@ __metadata:
     "@thi.ng/random": "npm:^4.1.39"
     "@thi.ng/strings": "npm:^3.9.35"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6786,7 +6786,7 @@ __metadata:
     "@thi.ng/strings": "npm:^3.9.35"
     "@thi.ng/transducers": "npm:^9.6.23"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6805,7 +6805,7 @@ __metadata:
     "@thi.ng/strings": "npm:^3.9.35"
     "@thi.ng/text-format": "npm:^2.2.54"
     "@thi.ng/transducers": "npm:^9.6.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6816,7 +6816,7 @@ __metadata:
   resolution: "@thi.ng/text-format-image@workspace:packages/text-format-image"
   dependencies:
     "@thi.ng/imago": "npm:^1.5.8"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6829,7 +6829,7 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/hex": "npm:^2.4.7"
     "@thi.ng/memoize": "npm:^4.0.38"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6839,7 +6839,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@thi.ng/timestamp@workspace:packages/timestamp"
   dependencies:
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6852,7 +6852,7 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6870,7 +6870,7 @@ __metadata:
     "@thi.ng/strings": "npm:^3.9.35"
     "@thi.ng/transducers": "npm:^9.6.23"
     "@types/node": "npm:^24.10.9"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6887,7 +6887,7 @@ __metadata:
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/timestamp": "npm:^1.1.33"
     "@thi.ng/transducers": "npm:^9.6.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6904,7 +6904,7 @@ __metadata:
     "@thi.ng/random": "npm:^4.1.39"
     "@thi.ng/strings": "npm:^3.9.35"
     "@thi.ng/transducers": "npm:^9.6.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6916,7 +6916,7 @@ __metadata:
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/transducers": "npm:^9.6.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6929,7 +6929,7 @@ __metadata:
     "@thi.ng/hdom": "npm:^9.4.101"
     "@thi.ng/hiccup": "npm:^5.3.37"
     "@thi.ng/transducers": "npm:^9.6.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6944,7 +6944,7 @@ __metadata:
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/paths": "npm:^5.2.33"
     "@thi.ng/transducers": "npm:^9.6.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6959,7 +6959,7 @@ __metadata:
     "@thi.ng/checks": "npm:^3.8.4"
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/transducers": "npm:^9.6.23"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6978,7 +6978,7 @@ __metadata:
     "@thi.ng/math": "npm:^5.15.3"
     "@thi.ng/random": "npm:^4.1.39"
     "@thi.ng/timestamp": "npm:^1.1.33"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -6989,7 +6989,7 @@ __metadata:
   resolution: "@thi.ng/trie@workspace:packages/trie"
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -7004,7 +7004,7 @@ __metadata:
     "@thi.ng/random": "npm:^4.1.39"
     "@thi.ng/transducers": "npm:^9.6.23"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -7014,7 +7014,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@thi.ng/unionstruct@workspace:packages/unionstruct"
   dependencies:
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -7029,7 +7029,7 @@ __metadata:
     "@thi.ng/equiv": "npm:^2.1.104"
     "@thi.ng/errors": "npm:^2.6.3"
     "@thi.ng/sexpr": "npm:^1.1.21"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -7041,7 +7041,7 @@ __metadata:
   dependencies:
     "@thi.ng/hex": "npm:^2.4.7"
     "@thi.ng/random": "npm:^4.1.39"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -7052,7 +7052,7 @@ __metadata:
   resolution: "@thi.ng/vclock@workspace:packages/vclock"
   dependencies:
     "@thi.ng/api": "npm:^8.12.14"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -7070,7 +7070,7 @@ __metadata:
     "@thi.ng/malloc": "npm:^6.1.136"
     "@thi.ng/transducers": "npm:^9.6.23"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -7088,7 +7088,7 @@ __metadata:
     "@thi.ng/memoize": "npm:^4.0.38"
     "@thi.ng/random": "npm:^4.1.39"
     "@thi.ng/strings": "npm:^3.9.35"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -7107,7 +7107,7 @@ __metadata:
     "@thi.ng/strings": "npm:^3.9.35"
     "@thi.ng/transducers": "npm:^9.6.23"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -7131,7 +7131,7 @@ __metadata:
     "@thi.ng/strings": "npm:^3.9.35"
     "@thi.ng/wasm-api": "npm:^2.4.16"
     "@types/node": "npm:^24.10.9"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   bin:
@@ -7147,7 +7147,7 @@ __metadata:
     "@thi.ng/wasm-api": "npm:^2.4.16"
     "@thi.ng/wasm-api-bindgen": "npm:^1.2.62"
     "@thi.ng/wasm-api-dom": "npm:^2.0.18"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -7163,7 +7163,7 @@ __metadata:
     "@thi.ng/prefixes": "npm:^2.3.65"
     "@thi.ng/wasm-api": "npm:^2.4.16"
     "@thi.ng/wasm-api-bindgen": "npm:^1.2.62"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -7176,7 +7176,7 @@ __metadata:
     "@thi.ng/api": "npm:^8.12.14"
     "@thi.ng/wasm-api": "npm:^2.4.16"
     "@thi.ng/wasm-api-bindgen": "npm:^1.2.62"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -7192,7 +7192,7 @@ __metadata:
     "@thi.ng/wasm-api-bindgen": "npm:^1.2.62"
     "@thi.ng/wasm-api-dom": "npm:^2.0.18"
     "@thi.ng/webgl": "npm:^6.9.95"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -7209,7 +7209,7 @@ __metadata:
     "@thi.ng/hex": "npm:^2.4.7"
     "@thi.ng/idgen": "npm:^2.2.88"
     "@thi.ng/logger": "npm:^3.2.13"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -7225,7 +7225,7 @@ __metadata:
     "@thi.ng/vector-pools": "npm:^3.2.85"
     "@thi.ng/vectors": "npm:^8.6.20"
     "@thi.ng/webgl": "npm:^6.9.95"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -7239,7 +7239,7 @@ __metadata:
     "@thi.ng/shader-ast": "npm:^1.1.37"
     "@thi.ng/shader-ast-glsl": "npm:^1.0.56"
     "@thi.ng/webgl": "npm:^6.9.95"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -7265,7 +7265,7 @@ __metadata:
     "@thi.ng/transducers": "npm:^9.6.23"
     "@thi.ng/vector-pools": "npm:^3.2.85"
     "@thi.ng/vectors": "npm:^8.6.20"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -7279,7 +7279,7 @@ __metadata:
     "@thi.ng/arrays": "npm:^2.14.7"
     "@thi.ng/checks": "npm:^3.8.4"
     "@thi.ng/errors": "npm:^2.6.3"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     typedoc: "npm:^0.28.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -7391,12 +7391,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"brace-expansion@npm:^2.0.1":
-  version: 2.0.1
-  resolution: "brace-expansion@npm:2.0.1"
+"brace-expansion@npm:^2.0.2":
+  version: 2.1.1
+  resolution: "brace-expansion@npm:2.1.1"
   dependencies:
     balanced-match: "npm:^1.0.0"
-  checksum: 10/a61e7cd2e8a8505e9f0036b3b6108ba5e926b4b55089eeb5550cd04a471fe216c96d4fe7e4c7f995c728c554ae20ddfc4244cad10aef255e72b62930afd233d1
+  checksum: 10/4681c533dc4e6c77b3ad795b38683d297fd03c739a17bfb2a338529fa7dcf4540683a79dcd662905f4c5b0db7cfda18daafcd18dd1bbf7c3b076fe0c9c3487eb
   languageName: node
   linkType: hard
 
@@ -7647,36 +7647,36 @@ __metadata:
   languageName: node
   linkType: hard
 
-"esbuild@npm:^0.27.2":
-  version: 0.27.2
-  resolution: "esbuild@npm:0.27.2"
+"esbuild@npm:^0.28.1":
+  version: 0.28.1
+  resolution: "esbuild@npm:0.28.1"
   dependencies:
-    "@esbuild/aix-ppc64": "npm:0.27.2"
-    "@esbuild/android-arm": "npm:0.27.2"
-    "@esbuild/android-arm64": "npm:0.27.2"
-    "@esbuild/android-x64": "npm:0.27.2"
-    "@esbuild/darwin-arm64": "npm:0.27.2"
-    "@esbuild/darwin-x64": "npm:0.27.2"
-    "@esbuild/freebsd-arm64": "npm:0.27.2"
-    "@esbuild/freebsd-x64": "npm:0.27.2"
-    "@esbuild/linux-arm": "npm:0.27.2"
-    "@esbuild/linux-arm64": "npm:0.27.2"
-    "@esbuild/linux-ia32": "npm:0.27.2"
-    "@esbuild/linux-loong64": "npm:0.27.2"
-    "@esbuild/linux-mips64el": "npm:0.27.2"
-    "@esbuild/linux-ppc64": "npm:0.27.2"
-    "@esbuild/linux-riscv64": "npm:0.27.2"
-    "@esbuild/linux-s390x": "npm:0.27.2"
-    "@esbuild/linux-x64": "npm:0.27.2"
-    "@esbuild/netbsd-arm64": "npm:0.27.2"
-    "@esbuild/netbsd-x64": "npm:0.27.2"
-    "@esbuild/openbsd-arm64": "npm:0.27.2"
-    "@esbuild/openbsd-x64": "npm:0.27.2"
-    "@esbuild/openharmony-arm64": "npm:0.27.2"
-    "@esbuild/sunos-x64": "npm:0.27.2"
-    "@esbuild/win32-arm64": "npm:0.27.2"
-    "@esbuild/win32-ia32": "npm:0.27.2"
-    "@esbuild/win32-x64": "npm:0.27.2"
+    "@esbuild/aix-ppc64": "npm:0.28.1"
+    "@esbuild/android-arm": "npm:0.28.1"
+    "@esbuild/android-arm64": "npm:0.28.1"
+    "@esbuild/android-x64": "npm:0.28.1"
+    "@esbuild/darwin-arm64": "npm:0.28.1"
+    "@esbuild/darwin-x64": "npm:0.28.1"
+    "@esbuild/freebsd-arm64": "npm:0.28.1"
+    "@esbuild/freebsd-x64": "npm:0.28.1"
+    "@esbuild/linux-arm": "npm:0.28.1"
+    "@esbuild/linux-arm64": "npm:0.28.1"
+    "@esbuild/linux-ia32": "npm:0.28.1"
+    "@esbuild/linux-loong64": "npm:0.28.1"
+    "@esbuild/linux-mips64el": "npm:0.28.1"
+    "@esbuild/linux-ppc64": "npm:0.28.1"
+    "@esbuild/linux-riscv64": "npm:0.28.1"
+    "@esbuild/linux-s390x": "npm:0.28.1"
+    "@esbuild/linux-x64": "npm:0.28.1"
+    "@esbuild/netbsd-arm64": "npm:0.28.1"
+    "@esbuild/netbsd-x64": "npm:0.28.1"
+    "@esbuild/openbsd-arm64": "npm:0.28.1"
+    "@esbuild/openbsd-x64": "npm:0.28.1"
+    "@esbuild/openharmony-arm64": "npm:0.28.1"
+    "@esbuild/sunos-x64": "npm:0.28.1"
+    "@esbuild/win32-arm64": "npm:0.28.1"
+    "@esbuild/win32-ia32": "npm:0.28.1"
+    "@esbuild/win32-x64": "npm:0.28.1"
   dependenciesMeta:
     "@esbuild/aix-ppc64":
       optional: true
@@ -7732,7 +7732,7 @@ __metadata:
       optional: true
   bin:
     esbuild: bin/esbuild
-  checksum: 10/7f1229328b0efc63c4184a61a7eb303df1e99818cc1d9e309fb92600703008e69821e8e984e9e9f54a627da14e0960d561db3a93029482ef96dc82dd267a60c2
+  checksum: 10/aaa4a922644afffac45e735c99caf343f881e2d36abcc6b6fb53c230bd69940504a5bb6b0041bdd1a690e748ebc681d3308a7d178987c523d74c63c2c280bac8
   languageName: node
   linkType: hard
 
@@ -7897,9 +7897,9 @@ __metadata:
   linkType: hard
 
 "ip-address@npm:^10.0.1":
-  version: 10.1.0
-  resolution: "ip-address@npm:10.1.0"
-  checksum: 10/a6979629d1ad9c1fb424bc25182203fad739b40225aebc55ec6243bbff5035faf7b9ed6efab3a097de6e713acbbfde944baacfa73e11852bb43989c45a68d79e
+  version: 10.2.0
+  resolution: "ip-address@npm:10.2.0"
+  checksum: 10/12fec399e1af5753ac322e47a6d81a50d3a528b3abb17c09525b2a2edcaedcca628c40520706f7037bc4d8e951b0296c47e7b86d0a8e6e2335c8f0ba4afcfac1
   languageName: node
   linkType: hard
 
@@ -8017,11 +8017,11 @@ __metadata:
   linkType: hard
 
 "minimatch@npm:^9.0.5":
-  version: 9.0.5
-  resolution: "minimatch@npm:9.0.5"
+  version: 9.0.9
+  resolution: "minimatch@npm:9.0.9"
   dependencies:
-    brace-expansion: "npm:^2.0.1"
-  checksum: 10/dd6a8927b063aca6d910b119e1f2df6d2ce7d36eab91de83167dd136bb85e1ebff97b0d3de1cb08bd1f7e018ca170b4962479fefab5b2a69e2ae12cb2edc8348
+    brace-expansion: "npm:^2.0.2"
+  checksum: 10/b91fad937deaffb68a45a2cb731ff3cff1c3baf9b6469c879477ed16f15c8f4ce39d63a3f75c2455107c2fdff0f3ab597d97dc09e2e93b883aafcf926ef0c8f9
   languageName: node
   linkType: hard
 
@@ -8260,9 +8260,9 @@ __metadata:
   linkType: hard
 
 "picomatch@npm:^4.0.3":
-  version: 4.0.3
-  resolution: "picomatch@npm:4.0.3"
-  checksum: 10/57b99055f40b16798f2802916d9c17e9744e620a0db136554af01d19598b96e45e2f00014c91d1b8b13874b80caa8c295b3d589a3f72373ec4aaf54baa5962d5
+  version: 4.0.4
+  resolution: "picomatch@npm:4.0.4"
+  checksum: 10/f6ef80a3590827ce20378ae110ac78209cc4f74d39236370f1780f957b7ee41c12acde0e4651b90f39983506fd2f5e449994716f516db2e9752924aff8de93ce
   languageName: node
   linkType: hard
 
@@ -8405,7 +8405,7 @@ __metadata:
   resolution: "root-workspace-0b6124@workspace:."
   dependencies:
     bun-types: "npm:1.3.6"
-    esbuild: "npm:^0.27.2"
+    esbuild: "npm:^0.28.1"
     html-minifier-terser: "npm:^7.2.0"
     tools: "workspace:^"
     typedoc: "npm:^0.28.16"
@@ -8733,9 +8733,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite@npm:^7.3.1":
-  version: 7.3.1
-  resolution: "vite@npm:7.3.1"
+"vite@npm:^7.3.2":
+  version: 7.3.2
+  resolution: "vite@npm:7.3.2"
   dependencies:
     esbuild: "npm:^0.27.0"
     fdir: "npm:^6.5.0"
@@ -8784,7 +8784,7 @@ __metadata:
       optional: true
   bin:
     vite: bin/vite.js
-  checksum: 10/62e48ffa4283b688f0049005405a004447ad38ffc99a0efea4c3aa9b7eed739f7402b43f00668c0ee5a895b684dc953d62f0722d8a92c5b2f6c95f051bceb208
+  checksum: 10/c5f7a9a60011c41c836cedf31c8ee7624102aff9b6a7f3aab2ff47639721bba0916f81994c3a3ea6577a16c4f0dfee1e7dbd244e0da8edd5954e3c6d48daaaa2
   languageName: node
   linkType: hard
 
