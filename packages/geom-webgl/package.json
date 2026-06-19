@@ -52,7 +52,7 @@
 		"@thi.ng/webgl": "^6.9.95"
 	},
 	"devDependencies": {
-		"esbuild": "^0.27.2",
+		"esbuild": "^0.28.1",
 		"typedoc": "^0.28.16",
 		"typescript": "^5.9.3"
 	},
